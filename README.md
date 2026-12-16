@@ -1,5 +1,5 @@
-# NUMPY-AND-PANDAS<BR><BR>
-Here are concise, structured study notes covering all concepts and syntax from your **NumPy & Pandas Data Analysis** assignment.
+# NUMPY-AND-PANDAS<BR>
+
 
 ---
 
